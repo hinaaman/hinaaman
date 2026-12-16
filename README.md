@@ -3,7 +3,7 @@
 I love building products. These days I'm herding a team of AI agents to build life science apps at work, and whatever I'm dreaming up on the side.
 
 **Frontend:** React, TypeScript, Next.js<br>
-**Backend:** Node.js, Python/Django, GraphQL<br>
+**Backend:** Node.js, Python/Django, GraphQL, Java<br>
 Always curious, and happy to learn whatever the product needs next.
 
 Based in Vancouver 🇨🇦. When I'm not building in front of a screen, you'll find me cycling, kayaking or reading. Currently: *The War That Ended Peace* by Margaret MacMillan.
